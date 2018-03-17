@@ -1,4 +1,4 @@
-# Building External Dependencies#
+# Building External Dependencies
 
 ## True Reality v0.1 Dependencies List
 
@@ -357,16 +357,3 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 + 18)  OSVR-RenderManager
      - Coming soon... 
-     
-
-## Linux
-
-+ 1) Boost  
-
-     - Download the Boost source files, we are using v1.61.0 (boost_1_61_0.zip)      
-     - Open a Linux terminal      
-     - Type in bootsrap.sh --prefix=<*install location*>, and press enter. (e.g. --prefix=/home/*username*/Development/boost-1_61)      
-     - Type in b2 --build-type=complete -- layout=versioned toolset=gcc link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx install; (where xx is the number of cores to use for building.)      
-           - The include and lib folders will be installed in the location provided by --prefix; [*Optionally, if you choose your install location to be TC's Ext location the following copying commands may be ignored.*]      
-     - Copy <*install location*>/boost_1_61/lib/* to /opt/Development/TrueReality/Ext/lib      
-     - Copy <*install location*>/boost_1_61/include/* to /opt/Development/TrueReality/Ext/include
