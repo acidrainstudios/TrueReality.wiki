@@ -25,5 +25,5 @@ True Reality (TR) is an open source LGPL game/simulation SDK written entirely in
 And many more features planned for the future.
 
 * [Repo Guidelines](https://github.com/acidrainstudios/TrueReality/wiki/Repository-Guidelines) 
-* [TC Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)
+* [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)
 * [Building External Dependencies](https://github.com/acidrainstudios/TrueReality/wiki/Building-External-Dependencies)
