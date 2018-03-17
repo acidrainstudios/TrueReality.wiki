@@ -42,13 +42,13 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 + 1) Boost  
 
-     - Download the Boost source files, we are using v1.61.0 (boost_1_61_0.zip)  
-     - Open VS2015 x64 x86 Cross Tools Command Prompt, and maneuver to the Boost folder.   
+     - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip)  
+     - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
      - Type in bootsrap.bat, and press enter.   
-     - Type in b2 --build-type=complete toolset=msvc-14.0 link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx  where xx is the number of cores to use for building.    
+     - Type in b2 --build-type=complete toolset=msvc-14.1 link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx  where xx is the number of cores to use for building.    
      - Two folders will be created, bin.2 and stage.   
-     - Copy boost_1_61_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
-     - Copy boost_1_61_0/boost to D:/Development/TrueReality/Ext/include    
+     - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
+     - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include    
          
 
 + 2) QPID Proton
