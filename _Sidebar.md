@@ -5,7 +5,7 @@
 * [Building External Dependencies](https://github.com/acidrainstudios/TrueReality/wiki/Building-External-Dependencies)
   * [Windows VS2017](https://github.com/acidrainstudios/TrueReality/wiki/Building-Windows-VS2017-External-Dependencies)
   * [Windows VS2015](https://github.com/acidrainstudios/TrueReality/wiki/Building-Windows-VS2015-External-Dependencies)
-  * [CentOS7 GCC4.8](https://github.com/acidrainstudios/TrueReality/wiki/Building-CentOS7-External-Dependencies)
+  * [CentOS7 GCC4.8](https://github.com/acidrainstudios/TrueReality/wiki/Building-CentOS7-GCC4.8-External-Dependencies)
 
 
 
