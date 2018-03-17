@@ -13,7 +13,7 @@
 + TR_LOG_PATH = c:\temp --This is an optional variable for changing the default path of the User Log file. It will be appended with \Logs\logname.html
 
 
-Append %TR_ROOT\bin;%TR_ROOT%\Ext\bin to the system PATH variable. 
+Append %TR_ROOT%\bin;%TR_ROOT%\Ext\bin to the system PATH variable. 
 
 ## Linux
 
