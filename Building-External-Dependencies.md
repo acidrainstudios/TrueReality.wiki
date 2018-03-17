@@ -1,5 +1,3 @@
-# Building External Dependencies
-
 ### Windows
 [Building Windows VS2015 External Dependencies](https://github.com/acidrainstudios/TrueReality/wiki/Building-Windows-VS2015-External-Dependencies) 
 
