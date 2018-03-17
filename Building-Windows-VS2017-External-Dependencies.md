@@ -3,17 +3,9 @@
 ## True Reality v0.1 Dependencies List
 
 + Boost 1.66.0 
-+ Qpid-Proton 0.13.1
-+ Qpid-cpp 0.34 
-+ Eigen 3.2.8 
 + Google Test 1.8.0 
 + JSonCPP 1.8.0 
-+ libfunctionality 0.1
 + FFMpeg 3.4
-
-Take a look at https://github.com/bjornblissing/osg-3rdparty-cmake.  
-It has some scripts to build OSG dependencies. 
-
 + Zlib 1.2.11 
 + LibJpeg 9b 
 + LibTiff 4.0.7
@@ -26,10 +18,6 @@ It has some scripts to build OSG dependencies.
 ```
 
 + OpenSceneGraph 3.4.1
-+ OpenCV 3.1.0
-+ VRPN 07.33   
-+ OSVR-Core 0.6 
-+ OSVR-RenderManager ???????
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
@@ -50,42 +38,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
      - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include    
          
-
-+ 2) QPID Proton
-
-     - Install CMake 3.3.0   
-     - Install Python 2.7.11  
-          
-     - Download QPID Proton, and run CMake  
-     - Press Configure    
-     - Change BUILD_JAVA to OFF  
-     - Change BUILD_TESTING to OFF  
-     - Change CMAKE_CONFIGURATION_TYPES to Debug;Release    
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)  
-     - Add /MP on the end of CMAKE_CXX_FLAGS
-     - Press Configure, Press Generate.   
-     - Open The Visual Studio Solution that is generated in VS   
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build    
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
-     - Go to your Ext folder, delete the newly created share directory
- 
-   
-+ 3) QPID Cpp
-      
-     - Install Ruby    rubyinstaller-2.3.0-x64.exe    
-     - Run CMake   
-     - Press Configure    
-     - In BUILD, select only BUILD_ACL, BUILD_AMQP, BUILD_HA, BUILD_SSL  
-     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release and CMAKE_BUILD_TYPE to Release  
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
-     - Add /MP on the end of CMAKE_CXX_FLAGS 
-     - Press Configure, Press Generate.  
-     - Open The Visual Studio Solution that is generated in VS. 
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
-     - Go to your Ext folder, delete the newly created docs and examples directories.
-
-+ 4) JSONCpp  
++ 2) JSONCpp  
 
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
      - Run CMake   
@@ -98,23 +51,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
-     
-
-+ 5) Eigen3     
-
-     - Run CMake   
-     - Press Configure    
-     - In Ungrouped Entries uncheck BUILD_TESTING  
-     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
-     - Add /MP on the end of CMAKE_CXX_FLAGS
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)    
-     - Press Configure, Press Generate.  
-     - Open The Visual Studio Solution that is generated in VS. 
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
-
-     
-+ 6) Google Test 
+      
++ 3) Google Test 
      - Open CMakeLists.txt and add
            #Sets the postfix on libraries. 
            set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
