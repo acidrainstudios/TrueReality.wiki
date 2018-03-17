@@ -61,28 +61,13 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Press Configure  
      - In BUILD select BUILD_GTEST, BUILD_SHARED_LIBS  
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
-     - Add /MP on the end of CMAKE_CXX_FLAGS 
+     - Add /MP /D_SILENCE_TR1_NAMESPACE_DEPRECATION_WARNING on the end of CMAKE_CXX_FLAGS 
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
      - Press Configure, Press Generate.  
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Go to your Ext folder, copy gmock_main.dll, gmock.dll, gtest_main.dll and gtest.dll and their debug versions from the lib folder to the bin folder. 
-
-
-+ 7) Libfunctionality 0.1
-      
-     - Run CMake   
-     - Press Configure 
-     - In BUILD deselect BUILD_TESTING 
-     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
-     - Add /MP on the end of CMAKE_CXX_FLAGS 
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
-     - Press Configure, Press Generate.  
-     - Open The Visual Studio Solution that is generated in VS. 
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build  
-     - Delete the readme, license, contributing and notice files that get installed in the Ext folder. 
 
 + 8) FFMpeg
      - MSYS2  
