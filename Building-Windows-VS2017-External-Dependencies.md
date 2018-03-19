@@ -2,22 +2,22 @@
 
 ## True Reality v0.1 Dependencies List
 
-+ Boost 1.66.0 
-+ Google Test 1.8.0 
-+ JSonCPP 1.8.0 
-+ FFMpeg 3.4
-+ Zlib 1.2.11 
-+ LibJpeg 9b 
-+ LibTiff 4.0.7
-+ LibPng 1.6.30  
++ [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
++ [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
++ [JSonCPP 1.8.0](https://github.com/open-source-parsers/jsoncpp/tree/1.8.0) 
++ [FFMpeg 3.4.2](https://github.com/FFmpeg/FFmpeg/tree/n3.4.2)
++ [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
++ [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
++ [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
++ [LibPng 1.6.34](https://sourceforge.net/projects/libpng/files/libpng16/1.6.34/)  
 
 ```
 #!c++
-+ GDAL 2.1.3 
++ [GDAL 2.2.3](https://download.osgeo.org/gdal/2.2.3/) 
 
 ```
 
-+ OpenSceneGraph 3.4.1
++ [OpenSceneGraph 3.4.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.4.1)
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
