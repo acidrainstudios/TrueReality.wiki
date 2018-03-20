@@ -77,7 +77,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - Rename C:\workspace\windows\msys64\usr\bin\link.exe to C:\workspace\windows\msys64\usr\bin\link_orig.exe, in order to use MSVC link.exe (naming conflict)    
 
      - YASM    
-         - Download yasm-<version>-win64.exe and move it to C:\workspace\windows     
+         - Download [yasm-<version>-win64.exe](http://yasm.tortall.net/Download.html) and move it to C:\workspace\windows     
          - Rename yasm-<version>-win64.exe to yasm.exe      
          - Add C:\workspace\windows to PATH environment variable (setx PATH "%PATH%;C:\workspace\windows)     
 
