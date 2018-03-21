@@ -9,7 +9,7 @@
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
-+ [LibPng 1.6.34](https://sourceforge.net/projects/libpng/files/libpng16/1.6.34/)  
++ [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
 
 ```
 #!c++
@@ -71,7 +71,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Go to your Ext folder, copy gmock_main.dll, gmock.dll, gtest_main.dll and gtest.dll and their debug versions from the lib folder to the bin folder. 
 
-+ 8) FFMpeg
++ 4) FFMpeg
      - MSYS2  
          - Download and run the installer at ​http://msys2.github.io.   
          - Follow the instructions and install it in C:\workspace\windows\msys64 
@@ -96,7 +96,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - Delete the share folder that was created in D:/Development/TrueReality/Ext folder.      
 
          
-+ 9) Zlib 1.2.11
++ 5) Zlib 1.2.11
 
      - Run CMake   
      - Press Configure 
@@ -110,7 +110,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
      - Delete the share folder that is created in Ext
 
-+ 10) LibJpeg 9c   
++ 6) LibJpeg 9c   
 
      - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9c folder
      - Run VS2017 x64 Native Tools Command Prompt in Admin mode    
@@ -123,8 +123,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy jconfig.h jdct.h jerror.h jinclude.h jmemsys.h jmorecfg.h jpegint.h jpeglib.h jversion.h to the D:\Development\TrueReality\Ext\include folder  
 
 
-
-+ 11) LibTiff 4.0.7
++ 7) LibTiff 4.0.9
 
      - Run CMake   
      - Press Configure 
@@ -139,7 +138,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Delete the share folder that is created in Ext    
 
 
-+ 12) LibPng 1.6.30 
++ 8) LibPng 1.6.32 
 
      - Run CMake   
      - Press Configure 
@@ -156,7 +155,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 ```
 #!c++
-+ 13) GDAL 2.1.3 (Still in the works)
++ 9) GDAL 2.1.3 (Still in the works)
      
      - In the file nmake.opt change MSVC_VER=1500 to MSVC_VER=1900   
      - Change: CXX_PDB_FLAGS=/Zi /Fd$(GDAL_ROOT)\gdal$(VERSION).pdb    
@@ -248,7 +247,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy gdal_\*.\* and gdal.lib to D:\Development\TrueReality\Ext\lib    
 ```
 	
-+ 14) OpenSceneGraph 3.4.1    
++ 10) OpenSceneGraph 3.4.1    
 
      - Run CMake   
      - Press Configure
