@@ -72,8 +72,9 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 + 8) FFMpeg
      - MSYS2  
          - Download and run the installer at ​http://msys2.github.io.   
-         - Follow the instructions and install it in C:\workspace\windows\msys64  
-         - Install required tools: pacman -S make gcc diffutils   
+         - Follow the instructions and install it in C:\workspace\windows\msys64 
+         - Run MSys after installation 
+         - Install required tools by typing in: pacman -S make gcc diffutils   
          - Rename C:\workspace\windows\msys64\usr\bin\link.exe to C:\workspace\windows\msys64\usr\bin\link_orig.exe, in order to use MSVC link.exe (naming conflict)    
 
      - YASM    
@@ -82,14 +83,15 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - Add C:\workspace\windows to PATH environment variable (setx PATH "%PATH%;C:\workspace\windows)     
 
      - Launch msys2 shell from Visual Studio Code shell    
-         - Run VS2015 x64 Native Tools Command Prompt in ADMIN mode    
-         - Run C:\workspace\windows\msys64\msys2_shell.cmd -use-full-path :will open msys2 shell inheriting %PATH% from VS2015 prompt   
-         - Ensure *which cl* exists and *which link* points to MSVC    
+         - Run VS2017 x64 Native Tools Command Prompt in ADMIN mode    
+         - Run C:\workspace\windows\msys64\msys2_shell.cmd -use-full-path :will open msys2 shell inheriting %PATH% from VS2017 prompt
+         - Check path in MSYS by running: printenv PATH
+         - Ensure that the cl and link point to MSVC in MSYS window by typing in: which cl and which link   
          - cd /c/path/to/ffmpeg   (or where ever it is installed)    
          - ./configure --toolchain=msvc --arch=x86_64 --enable-shared --enable-yasm --enable-asm --disable-static --prefix=/D/Development/TrueReality/Ext    
          - make -jxx (Where xx is the number of cores you have)
          - make install   
-         - Delete the share folder that was created in D:/Development/TrueReality/Ext/lib folder.      
+         - Delete the share folder that was created in D:/Development/TrueReality/Ext folder.      
 
          
 + 9) Zlib 1.2.11
