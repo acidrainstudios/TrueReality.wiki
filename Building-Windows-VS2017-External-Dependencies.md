@@ -110,14 +110,15 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
      - Delete the share folder that is created in Ext
 
-+ 10) LibJpeg 9b   
++ 10) LibJpeg 9c   
 
-     - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9b folder
-     - Run VS2015 x64 x86 Cross Tools Command Prompt in admin mode    
-     - Navigate to the jpeg-9b folder
-     - nmake -f makefile.vc setup-v10
-     - Open the created jpeg.sln in VS2015, update the project
-     - In the Configuration Manager, create a x64 profile, and set up an additional Debug build with file output that has a "d" suffix. 
+     - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9c folder
+     - Run VS2017 x64 Native Tools Command Prompt in Admin mode    
+     - Navigate to the jpeg-9c folder
+     - nmake -f makefile.vc setup-v15
+     - Open the created jpeg.sln in VS2017, update the project
+     - In the Configuration Manager, create a x64 profile, and set up an additional Debug build with file output that has a "d" "Target Name" $(ProjectName)d suffix. 
+     - Remove NDEBUG from the Processor line in the debug profile 
      - Copy jpeg.lib and jpegd.lib to the D:\Development\TrueReality\Ext\lib folder  
      - Copy jconfig.h jdct.h jerror.h jinclude.h jmemsys.h jmorecfg.h jpegint.h jpeglib.h jversion.h to the D:\Development\TrueReality\Ext\include folder  
 
