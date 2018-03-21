@@ -43,6 +43,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
      - Run CMake   
      - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)    
      - In BUILD, select BUILD_SHARED_LIBS and deselect BUILD_STATIC_LIBS   
@@ -58,7 +59,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
            set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
        on the line after project( googletest-distribution ) command. 
      - Run CMake 
-     - Press Configure  
+     - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish 
      - In BUILD select BUILD_GTEST, BUILD_SHARED_LIBS  
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
      - Add /MP /D_SILENCE_TR1_NAMESPACE_DEPRECATION_WARNING on the end of CMAKE_CXX_FLAGS 
@@ -98,6 +100,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
      - Run CMake   
      - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
      - In INSTALL change all paths to point to your Ext folder.  C:\Program Files\Zlib\bin to D:/Development/TrueReality/Ext/bin, etc etc
@@ -105,7 +108,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
-     - Delete the man folder that is created in Ext
+     - Delete the share folder that is created in Ext
 
 + 10) LibJpeg 9b   
 
@@ -124,6 +127,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
      - Run CMake   
      - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
      - Add /MP on the end of CMAKE_CXX_FLAGS   
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
@@ -138,6 +142,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
      - Run CMake   
      - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
      - In CMAKE Add /MP on the end of CMAKE_C_FLAGS   
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)    
      - In PNG uncheck PNG_TESTS
@@ -245,7 +250,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 + 14) OpenSceneGraph 3.4.1    
 
      - Run CMake   
-     - Press Configure 
+     - Press Configure
+     - Select Visual Studio 15 2017 Win64, press Finish 
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
      - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
