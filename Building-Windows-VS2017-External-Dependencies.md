@@ -2,6 +2,7 @@
 
 ## True Reality v0.1 Dependencies List
 
++ [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
 + [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
 + [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
 + [JSonCPP 1.8.0](https://github.com/open-source-parsers/jsoncpp/tree/1.8.0) 
@@ -26,9 +27,19 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 ## Windows
 
++ 1) GLEW
+     - Download GLEW 2.1.0 
+     - Run CMake with CmakeLists.txt in the build\cmake folder. 
+     - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
+     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
+     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
+     - Press Configure, Press Generate.  
+     - Open The Visual Studio Solution that is generated in VS. 
+     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
+     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build      
 
-
-+ 1) Boost  
++ 2) Boost  
 
      - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip)  
      - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
@@ -38,7 +49,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
      - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include    
          
-+ 2) JSONCpp  
++ 3) JSONCpp  
 
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
      - Run CMake   
@@ -53,7 +64,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
       
-+ 3) Google Test 
++ 4) Google Test 
      - Open CMakeLists.txt and add
            #Sets the postfix on libraries. 
            set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
@@ -71,7 +82,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Go to your Ext folder, copy gmock_main.dll, gmock.dll, gtest_main.dll and gtest.dll and their debug versions from the lib folder to the bin folder. 
 
-+ 4) FFMpeg
++ 5) FFMpeg
      - MSYS2  
          - Download and run the installer at ​http://msys2.github.io.   
          - Follow the instructions and install it in C:\workspace\windows\msys64 
@@ -96,7 +107,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - Delete the share folder that was created in D:/Development/TrueReality/Ext folder.      
 
          
-+ 5) Zlib 1.2.11
++ 6) Zlib 1.2.11
 
      - Run CMake   
      - Press Configure 
@@ -110,7 +121,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
      - Delete the share folder that is created in Ext
 
-+ 6) LibJpeg 9c   
++ 7) LibJpeg 9c   
 
      - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9c folder
      - Run VS2017 x64 Native Tools Command Prompt in Admin mode    
@@ -123,7 +134,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy jconfig.h jdct.h jerror.h jinclude.h jmemsys.h jmorecfg.h jpegint.h jpeglib.h jversion.h to the D:\Development\TrueReality\Ext\include folder  
 
 
-+ 7) LibTiff 4.0.9
++ 8) LibTiff 4.0.9
 
      - Run CMake   
      - Press Configure 
@@ -138,7 +149,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Delete the share folder that is created in Ext    
 
 
-+ 8) LibPng 1.6.32 
++ 9) LibPng 1.6.32 
 
      - Run CMake   
      - Press Configure 
@@ -155,7 +166,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 ```
 #!c++
-+ 9) GDAL 2.1.3 (Still in the works)
++ 10) GDAL 2.1.3 (Still in the works)
      
      - In the file nmake.opt change MSVC_VER=1500 to MSVC_VER=1900   
      - Change: CXX_PDB_FLAGS=/Zi /Fd$(GDAL_ROOT)\gdal$(VERSION).pdb    
@@ -247,7 +258,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy gdal_\*.\* and gdal.lib to D:\Development\TrueReality\Ext\lib    
 ```
 	
-+ 10) OpenSceneGraph 3.4.1    
++ 11) OpenSceneGraph 3.4.1    
 
      - Run CMake   
      - Press Configure
