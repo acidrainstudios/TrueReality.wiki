@@ -164,6 +164,14 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Delete the share folder that is created in Ext    
 
 
++ 10) GDAL 2.2.4
+     - Download GDAL 2.2.4
+     - Run VS2017 x64 Native Tools Command Prompt in Admin mode
+     - Navigate to the GDAL folder
+     - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
+     - Open VS2017 and open the created gdal_vs2017.vcxproj project file
+
+
 ```
 #!c++
 + 10) GDAL 2.1.3 (Still in the works)
