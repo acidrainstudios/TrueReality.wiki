@@ -170,6 +170,13 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Navigate to the GDAL folder
      - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
      - Open VS2017 and open the created gdal_vs2017.vcxproj project file
+     - Save the solution
+     - Go to BUILD>Batch Build, select Release, and click Build  
+     - After the build is complete, go to the GDAL folder, open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
+
+
+     - nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
+
 
 
 ```
