@@ -11,13 +11,7 @@
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
-
-```
-#!c++
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
-
-```
-
 + [OpenSceneGraph 3.4.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.4.1)
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
@@ -193,6 +187,6 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Fix FFMpeg paths
      - Press Configure, Press Generate.    
      - Open The Visual Studio Solution that is generated in VS.
-     - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list.   
+     - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list if they are there.   
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
