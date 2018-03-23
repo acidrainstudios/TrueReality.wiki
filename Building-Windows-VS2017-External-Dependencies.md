@@ -129,6 +129,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Open the created jpeg.sln in VS2017, update the project
      - In the Configuration Manager, create a x64 profile, and set up an additional Debug build with file output that has a "d" "Target Name" $(ProjectName)d suffix. 
      - Remove NDEBUG from the Processor line in the debug profile 
+     - Go to BUILD>Batch Build, select Debug and Release, and click Build
      - Copy jpeg.lib and jpegd.lib to the D:\Development\TrueReality\Ext\lib folder  
      - Copy jconfig.h jdct.h jerror.h jinclude.h jmemsys.h jmorecfg.h jpegint.h jpeglib.h jversion.h to the D:\Development\TrueReality\Ext\include folder  
 
@@ -141,6 +142,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
      - Add /MP on the end of CMAKE_CXX_FLAGS   
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+     - Press Configure
+     - Fix the ZLib paths
      - Press Configure, Press Generate.  
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
@@ -153,6 +156,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Run CMake   
      - Press Configure 
      - Select Visual Studio 15 2017 Win64, press Finish
+     - Fix the ZLib paths
+     - Press Configure 
      - In CMAKE Add /MP on the end of CMAKE_C_FLAGS   
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)    
      - In PNG uncheck PNG_TESTS
@@ -167,110 +172,10 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Download GDAL 2.2.4
      - Run VS2017 x64 Native Tools Command Prompt in Admin mode
      - Navigate to the GDAL folder
+     - Open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
      - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
-     - Open VS2017 and open the created gdal_vs2017.vcxproj project file
-     - Save the solution
-     - Go to BUILD>Batch Build, select Release, and click Build  
-     - After the build is complete, go to the GDAL folder, open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
-
-
-     - nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
-
-
-
-```
-#!c++
-+ 10) GDAL 2.1.3 (Still in the works)
-     
-     - In the file nmake.opt change MSVC_VER=1500 to MSVC_VER=1900   
-     - Change: CXX_PDB_FLAGS=/Zi /Fd$(GDAL_ROOT)\gdal$(VERSION).pdb    
-        to:    
-               !IFNDEF DEBUG   
-               CXX_PDB_FLAGS=/Zi /Fd$(GDAL_ROOT)\gdal$(VERSION).pdb   
-               !ELSE   
-               CXX_PDB_FLAGS=/Zi /Fd$(GDAL_ROOT)\gdal$(VERSION)d.pdb   
-               !ENDIF   
-     - Find OPTFLAGS and add /MP to the end of both of the OPTFLAGS lines for multi-core build    
-     - Uncomment WIN64=YES in nmake.opt  
-     - Replace GDAL_DLL =	gdal$(VERSION).dll with:         
-              !IFNDEF DEBUG     
-              GDAL_DLL =       gdal$(VERSION).dll    
-              !ELSE      
-              GDAL_DLL =       gdal$(VERSION)d.dll      
-              !ENDIF     
-     - Replace GDALLIB	=    $(GDAL_ROOT)/gdal_i.lib with:   
-              !IFNDEF DEBUG     
-              GDALLIB =       $(GDAL_ROOT)/gdal_i.lib     
-              !ELSE      
-              GDALLIB =       $(GDAL_ROOT)/gdal_id.lib     
-              !ENDIF 
-     - Replace GDALLIB	=    $(GDAL_ROOT)/gdal.lib with:   
-              !IFNDEF DEBUG     
-              GDALLIB =       $(GDAL_ROOT)/gdal.lib    
-              !ELSE      
-              GDALLIB =       $(GDAL_ROOT)/gdald.lib     
-              !ENDIF   
-     - In file makefile.vc change if exist gdal_i.lib del gdal_i.\* to if exist $(GDALLIB) del gdal_i\*.\*    
-     - Change:      
-           if exist gdal.lib del gdal.lib   
-           lib /nologo /out:gdal.lib $(LIBOBJ)    
-        to:    
-           !IFNDEF DEBUG      
-           if exist gdal.lib del gdal.lib    
-           lib /nologo /out:gdal.lib $(LIBOBJ)    
-           !ELSE       
-           if exist gdald.lib del gdald.lib    
-           lib /nologo /out:gdald.lib $(LIBOBJ)    
-           !ENDIF        
-     - Change:      
-           if exist gdal.lib del gdal.lib      
-           if exist $(GDAL_DLL) del $(GDAL_DLL)    
-           if exist $(GDAL_DLL).manifest del $(GDAL_DLL).manifest    
-           if exist gdal_i.lib del gdal_i.*        
-        to:    
-           !IFNDEF DEBUG     
-           if exist gdal.lib del gdal.lib    
-           if exist gdal$(VERSION).dll del gdal$(VERSION).dll    
-           if exist gdal_i.lib del gdal_i.\*    
-           if exist gdal.dll.manifest del gdal.dll.manifest    
-           !ELSE       
-           if exist gdald.lib del gdald.lib    
-           if exist gdal$(VERSION)d.dll del gdal$(VERSION)d.dll    
-           if exist gdal_id.lib del gdal_id.\*    
-           if exist gdald.dll.manifest del gdald.dll.manifest    
-           !ENDIF   
-     - Change: cp gdal.lib port\\\*.h gcore\\\*.h ogr\\\*.h $(DISTDIR) to: cp $(GDALLIB) port\\\*.h gcore\\\*.h ogr\*.h $(DISTDIR)    
-     - Change:  
-           /out:$(GDAL_DLL) /implib:gdal_i.lib $(LINKER_FLAGS)    
-          if exist $(GDAL_DLL).manifest mt -manifest $(GDAL_DLL).manifest -outputresource:$(GDAL_DLL);2    
-        to:  
-           !IFNDEF DEBUG    
-           /out:$(GDAL_DLL) /implib:gdal_i.lib $(LINKER_FLAGS)    
-           if exist gdal$(VERSION).dll.manifest mt -manifest gdal$(VERSION).dll.manifest -outputresource:gdal$(VERSION).dll;2      
-           !ELSE    
-           /out:$(GDAL_DLL) /implib:gdal_id.lib $(LINKER_FLAGS)    
-	   if exist gdal$(VERSION)d.dll.manifest mt -manifest gdal$(VERSION)d.dll.manifest -outputresource:gdal$(VERSION)d.dll;2   
-           !ENDIF     
-     - Change: copy gdal_i.lib $(LIBDIR) to: copy $(GDALLIB) $(LIBDIR)    
-
-     - In file makegdal_gen.bat, find two lines that say:     
-            echo     ^<PlatformToolset^>v120^</PlatformToolset^>            >> %_mainfile_%      
-       and change them to say:      
-            echo     ^<PlatformToolset^>v140^</PlatformToolset^>            >> %_mainfile_%     
-     - In file ./apps/makefile.vc change LIBS	=	$(GDAL_ROOT)\gdal_i.lib to  LIBS	=	$(GDALLIB) and move it after the !INCLUDE line.     
-     - Open a command prompt and navigate to the gdal folder
-     - Type in and run: makegdal_gen.bat 14.0 64 gdal14
-     - Open gdal14.vcxproj in VS2015
-     - Go to Project>Properties>NMake, select the DEBUG Configuration, and add DEBUG=1 to the end of every command line argument in General    
-     - There are still configuration problems with this project, so you will need to Clean, Build as Release, copy the files. Clean, Build as Debug, copy the files. 
-     - Clean the project, run the Debug build.      
-     - Copy gdal201d.* to D:\Development\TrueReality\Ext\bin   
-     - Copy gdal_\*.\* and gdald.lib to D:\Development\TrueReality\Ext\lib    
-     - Copy port\\\*.h, gcore\\\*.h, alg\\\*.h, ogr\\\*.h, frmts\\mem\\memdataset.h, frmts\\raw\\rawdataset.h, frmts\\vrt\\\*.h, ogr\\ogrsf_frmts\\\*.h, gnm\\\*.h, apps\\gdal_utils.h to D:\\Development\\TrueReality\Ext\include
-     - Clean the project, run the Release build. 
-     - Copy gdal201.\* to D:\Development\TrueReality\Ext\bin   
-     - Copy gdal_\*.\* and gdal.lib to D:\Development\TrueReality\Ext\lib    
-```
+     - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
+     - Delete the data and html folders that are created in Ext    
 	
 + 11) OpenSceneGraph 3.4.1    
 
@@ -280,7 +185,12 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
      - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
-     - In WIN32 turn on WIN32_USE_MP   
+     - In WIN32 turn on WIN32_USE_MP  
+     - Fix ZLib paths 
+     - Fix TIFF paths
+     - Fix JPeg paths
+     - Fix GDAL paths
+     - Fix FFMpeg paths
      - Press Configure, Press Generate.    
      - Open The Visual Studio Solution that is generated in VS.
      - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list.   
