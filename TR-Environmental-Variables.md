@@ -18,7 +18,7 @@ Append %TR_BIN%;%TR_LIB%;%TR_INC%  to the system PATH variable. Depending on you
 ## Linux
 
 + TR_ROOT= /opt/TrueReality
-+ TR_LIB = $TR_ROOT/lib64:$TR_ROOT/Ext/lib64:$TR_ROOT/Ext/lib
++ TR_LIB = $TR_ROOT/lib:$TR_ROOT/Ext/lib
 + TR_BIN = $TR_ROOT/bin:$TR_ROOT/Ext/bin
 + TR_INC = $TR_ROOT/include:$TR_ROOT/Ext/include
 + TR_DATA = $TR_ROOT/Data --This is an optional variable for changing the default path of the Data folder. 
