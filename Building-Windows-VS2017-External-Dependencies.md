@@ -161,32 +161,32 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Delete the share folder that is created in Ext    
 
-
 + 10) GDAL 2.2.4
-     - Download GDAL 2.2.4
-     - Run VS2017 x64 Native Tools Command Prompt in Admin mode
-     - Navigate to the GDAL folder
-     - Open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
-     - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
-     - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
-     - Delete the data and html folders that are created in Ext    
+
+      - Download GDAL 2.2.4
+      - Run VS2017 x64 Native Tools Command Prompt in Admin mode
+      - Navigate to the GDAL folder
+      - Open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
+      - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
+      - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
+      - Delete the data and html folders that are created in Ext    
 	
 + 11) OpenSceneGraph 3.4.1    
 
-     - Run CMake   
-     - Press Configure
-     - Select Visual Studio 15 2017 Win64, press Finish 
-     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
-     - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
-     - In WIN32 turn on WIN32_USE_MP  
-     - Fix ZLib paths 
-     - Fix TIFF paths
-     - Fix JPeg paths
-     - Fix GDAL paths
-     - Fix FFMpeg paths
-     - Press Configure, Press Generate.    
-     - Open The Visual Studio Solution that is generated in VS.
-     - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list if they are there.   
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
+      - Run CMake   
+      - Press Configure
+      - Select Visual Studio 15 2017 Win64, press Finish 
+      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
+      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+      - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
+      - In WIN32 turn on WIN32_USE_MP  
+      - Fix ZLib paths 
+      - Fix TIFF paths
+      - Fix JPeg paths
+      - Fix GDAL paths
+      - Fix FFMpeg paths
+      - Press Configure, Press Generate.    
+      - Open The Visual Studio Solution that is generated in VS.
+      - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list if they are there.   
+      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
+      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
