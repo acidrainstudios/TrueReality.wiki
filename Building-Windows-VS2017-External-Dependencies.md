@@ -5,7 +5,7 @@
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
 + [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
 + [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
-+ [JSonCPP 1.8.0](https://github.com/open-source-parsers/jsoncpp/tree/1.8.0) 
++ [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
 + [FFMpeg 3.4.2](https://github.com/FFmpeg/FFmpeg/tree/n3.4.2)
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
