@@ -6,8 +6,8 @@
 + [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
 + [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
 + [JSonCPP 1.8.0](https://github.com/open-source-parsers/jsoncpp/tree/1.8.0) 
-+ [FFMpeg 3.4.2](https://github.com/FFmpeg/FFmpeg/tree/n3.4.2)
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
++ [FFMpeg 3.4.2](https://github.com/FFmpeg/FFmpeg/tree/n3.4.2)
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
@@ -82,7 +82,21 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Go to your Ext folder, copy gmock_main.dll, gmock.dll, gtest_main.dll and gtest.dll and their debug versions from the lib folder to the bin folder. 
 
-+ 5) FFMpeg
++ 5) Zlib 1.2.11
+
+     - Run CMake   
+     - Press Configure 
+     - Select Visual Studio 15 2017 Win64, press Finish
+     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
+     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+     - In INSTALL change all paths to point to your Ext folder.  C:\Program Files\Zlib\bin to D:/Development/TrueReality/Ext/bin, etc etc
+     - Press Configure, Press Generate.  
+     - Open The Visual Studio Solution that is generated in VS. 
+     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
+     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
+     - Delete the share folder that is created in Ext
+
++ 6) FFMpeg
      - MSYS2  
          - Download and run the installer at ​http://msys2.github.io.   
          - Follow the instructions and install it in C:\workspace\windows\msys64 
@@ -105,21 +119,6 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - make -jxx (Where xx is the number of cores you have)
          - make install   
          - Delete the share folder that was created in D:/Development/TrueReality/Ext folder.      
-
-         
-+ 6) Zlib 1.2.11
-
-     - Run CMake   
-     - Press Configure 
-     - Select Visual Studio 15 2017 Win64, press Finish
-     - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
-     - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
-     - In INSTALL change all paths to point to your Ext folder.  C:\Program Files\Zlib\bin to D:/Development/TrueReality/Ext/bin, etc etc
-     - Press Configure, Press Generate.  
-     - Open The Visual Studio Solution that is generated in VS. 
-     - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
-     - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
-     - Delete the share folder that is created in Ext
 
 + 7) LibJpeg 9c   
 
