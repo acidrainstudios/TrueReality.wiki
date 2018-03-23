@@ -14,6 +14,8 @@
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
 + [OpenSceneGraph 3.4.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.4.1)
 
+For best results, build the dependencies in the order they are listed. Some of them depend on others. 
+
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
 Note:
