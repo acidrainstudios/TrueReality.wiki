@@ -3,7 +3,7 @@
 ## True Reality v0.1 Dependencies List
 
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
-+ [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
++ [Boost 1.65.1](https://dl.bintray.com/boostorg/release/1.65.1/source/) 
 + [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
@@ -37,13 +37,13 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 + 2) Boost  
 
-     - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip)  
+     - Download the Boost source files, we are using v1.65.1 (boost_1_65_1.zip)  
      - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
      - Type in bootsrap.bat, and press enter.   
      - Type in b2 --build-type=complete toolset=msvc-14.1 link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx  where xx is the number of cores to use for building.    
      - Two folders will be created, bin.2 and stage.   
-     - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
-     - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include    
+     - Copy boost_1_65_1/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
+     - Copy boost_1_65_1/boost to D:/Development/TrueReality/Ext/include    
          
 + 3) JSONCpp  
 
