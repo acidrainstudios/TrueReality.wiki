@@ -184,6 +184,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Select Visual Studio 15 2017 Win64, press Finish 
       - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
       - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+      - Delete PNG_LIBRARY_DEBUG, PNG_LIBRARY_RELEASE, PNG_PNG_INCLUDE_DIR. OSG will not build with freetype png support. 
       - Press Configure, Press Generate.    
       - Open The Visual Studio Solution that is generated in VS.
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
