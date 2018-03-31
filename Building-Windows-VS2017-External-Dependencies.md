@@ -189,7 +189,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
 
-+ 11) OpenSceneGraph 3.4.1    
++ 12) OpenSceneGraph 3.4.1    
 
       - Run CMake   
       - Press Configure
