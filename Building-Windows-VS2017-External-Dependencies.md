@@ -12,6 +12,7 @@
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
++ [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
 + [OpenSceneGraph 3.4.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.4.1)
 
 For best results, build the dependencies in the order they are listed. Some of them depend on others. 
@@ -176,7 +177,18 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
       - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
       - Delete the data and html folders that are created in Ext    
-	
+
++ 11) FreeType 2.9
+      - Run CMake   
+      - Press Configure
+      - Select Visual Studio 15 2017 Win64, press Finish 
+      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
+      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+      - Press Configure, Press Generate.    
+      - Open The Visual Studio Solution that is generated in VS.
+      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
+      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
+
 + 11) OpenSceneGraph 3.4.1    
 
       - Run CMake   
