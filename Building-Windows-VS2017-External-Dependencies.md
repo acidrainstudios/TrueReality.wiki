@@ -13,7 +13,7 @@
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
 + [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
-+ [OpenSceneGraph 3.4.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.4.1)
++ [OpenSceneGraph 3.6.1](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.1)
 
 For best results, build the dependencies in the order they are listed. Some of them depend on others. 
 
@@ -190,14 +190,16 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
 
-+ 12) OpenSceneGraph 3.4.1    
++ 12) OpenSceneGraph 3.6.1    
 
       - Run CMake   
       - Press Configure
       - Select Visual Studio 15 2017 Win64, press Finish 
       - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
       - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
+      - Change OPENGL_PROFILE to GL3
       - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
+      - Turn on OSG_GL3_AVAILABLE
       - In WIN32 turn on WIN32_USE_MP  
       - Fix ZLib paths 
       - Fix TIFF paths
@@ -205,7 +207,6 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Fix GDAL paths
       - Fix FFMpeg paths
       - Press Configure, Press Generate.    
-      - Open The Visual Studio Solution that is generated in VS.
-      - There is an error in Plugins png project. Go to its properties, Release configuration, go to Linker>Input>Additional Dependencies, and remove optimized.lib debug.lib and libpng16d.lib from the list if they are there.   
+      - Open The Visual Studio Solution that is generated in VS. 
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
