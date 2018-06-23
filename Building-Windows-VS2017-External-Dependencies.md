@@ -193,18 +193,17 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 + 12) OpenSceneGraph 3.6.1    
 
       - Run CMake   
-      - Press Add Entry and add OPENGL_PROFILE variable with GL3 value as a string
       - Press Configure
       - Select Visual Studio 15 2017 Win64, press Finish 
       - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
       - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
       - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
       - In WIN32 turn on WIN32_USE_MP  
-      - Fix ZLib paths 
-      - Fix TIFF paths
-      - Fix JPeg paths
-      - Fix GDAL paths
-      - Fix FFMpeg paths
+      - Fix ZLib paths if needed 
+      - Fix TIFF paths if needed
+      - Fix JPeg paths if needed
+      - Fix GDAL paths if needed
+      - Fix FFMpeg paths if needed
       - Press Configure, Press Generate.    
       - Open The Visual Studio Solution that is generated in VS. 
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
