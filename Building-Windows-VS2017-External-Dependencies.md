@@ -39,7 +39,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 + 2) Boost  
 
      - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip) 
-     - Open boost_1_60_0\boost\config\compiler\visualc.hpp 
+     - Open boost_1_66_0\boost\config\compiler\visualc.hpp 
      - On line 330 Change 1911 to 1914 so the line reads: #if (_MSC_VER > 1914)
      - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
      - Type in bootsrap.bat, and press enter.   
