@@ -208,3 +208,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Open The Visual Studio Solution that is generated in VS. 
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
+
++ 13) Final Edits
+      - Some projects place their .lib files in the Bin folder instead of Lib, we want to move them all to the Lib.
+      - Find and Move all *.lib files from D:/Development/TrueReality/Ext/bin to D:/Development/TrueReality/Ext/lib
