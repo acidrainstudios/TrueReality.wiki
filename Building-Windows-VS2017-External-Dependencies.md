@@ -24,7 +24,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 ## Windows
 
-+ 1) GLEW
++ 1) GLEW 2.1.0
      - Download GLEW 2.1.0 
      - Run CMake with CmakeLists.txt in the build\cmake folder. 
      - Press Configure 
@@ -36,7 +36,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build      
 
-+ 2) Boost  
++ 2) Boost 1.66.0  
 
      - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip) 
      - Open boost_1_66_0\boost\config\compiler\visualc.hpp 
@@ -50,7 +50,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 
          
-+ 3) JSONCpp  
++ 3) JSONCpp 1.8.4  
 
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
      - Run CMake   
@@ -65,7 +65,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
       
-+ 4) Google Test 
++ 4) Google Test 1.8.0 
      - Open CMakeLists.txt and add
            #Sets the postfix on libraries. 
            set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
@@ -97,7 +97,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
      - Delete the share folder that is created in Ext
 
-+ 6) FFMpeg
++ 6) FFMpeg 3.4.4
      - MSYS2  
          - Download and run the installer at ​http://msys2.github.io.   
          - Follow the instructions and install it in C:\workspace\windows\msys64 
