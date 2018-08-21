@@ -7,7 +7,7 @@
 + [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
-+ [FFMpeg 3.4.2](https://github.com/FFmpeg/FFmpeg/tree/n3.4.2)
++ [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
