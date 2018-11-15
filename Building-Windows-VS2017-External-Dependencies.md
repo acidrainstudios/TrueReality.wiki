@@ -4,7 +4,7 @@
 
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
 + [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
-+ [Google Test 1.8.0](https://github.com/google/googletest/releases/tag/release-1.8.0) 
++ [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
 + [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
@@ -65,7 +65,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
       
-+ 4) Google Test 1.8.0 
++ 4) Google Test 1.8.1 
      - Open CMakeLists.txt and add
            #Sets the postfix on libraries. 
            set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
@@ -73,16 +73,14 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Run CMake 
      - Press Configure 
      - Select Visual Studio 15 2017 Win64, press Finish 
-     - In BUILD select BUILD_GTEST, BUILD_SHARED_LIBS  
+     - In BUILD select BUILD_SHARED_LIBS  
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
-     - Add /MP /D_SILENCE_TR1_NAMESPACE_DEPRECATION_WARNING on the end of CMAKE_CXX_FLAGS 
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
      - Press Configure, Press Generate.  
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
-     - Go to your Ext folder, copy gmock_main.dll, gmock.dll, gtest_main.dll and gtest.dll and their debug versions from the lib folder to the bin folder. 
-
+     
 + 5) Zlib 1.2.11
 
      - Run CMake   
