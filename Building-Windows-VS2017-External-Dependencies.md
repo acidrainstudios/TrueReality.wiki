@@ -13,7 +13,7 @@
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/1.6.32/)  
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
 + [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
-+ [OpenSceneGraph 3.6.2](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.2)
++ [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
 
 For best results, build the dependencies in the order they are listed. Some of them depend on others. 
 
@@ -188,7 +188,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
 
-+ 12) OpenSceneGraph 3.6.2    
++ 12) OpenSceneGraph 3.6.3    
 
       - Run CMake   
       - Press Configure
