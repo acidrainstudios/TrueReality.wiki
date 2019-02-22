@@ -36,8 +36,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build      
 
-+ 2) Boost 1.66.0  
 
++ 2) Boost 1.66.0  
      - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip) 
      - Open boost_1_66_0\boost\config\compiler\visualc.hpp 
      - On line 330 Change 1911 to 1914 so the line reads: #if (_MSC_VER > 1914)
@@ -48,10 +48,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
      - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include 
 
-
          
 + 3) JSONCpp 1.8.4  
-
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
      - Run CMake   
      - Press Configure 
@@ -59,12 +57,13 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)    
      - In BUILD, select BUILD_SHARED_LIBS and deselect BUILD_STATIC_LIBS   
-     - In JSONCPP deselect JSONCPP_WITH_TEST, JSONCPP_WITH_POST_BUILD_UNITTEST, JSONCPP_WITH_PKGCONFIG_SUPPORT, and select JSONCPP_WITH_CMAKE_PACKAGE         
+     - In JSONCPP deselect JSONCPP_WITH_TESTS, JSONCPP_WITH_POST_BUILD_UNITTEST, JSONCPP_WITH_PKGCONFIG_SUPPORT, and select JSONCPP_WITH_CMAKE_PACKAGE         
      - Press Configure, Press Generate.  
      - Open The Visual Studio Solution that is generated in VS. 
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build   
       
+
 + 4) Google Test 1.8.1 
      - Open CMakeLists.txt and add
            #Sets the postfix on libraries. 
@@ -81,8 +80,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      
-+ 5) Zlib 1.2.11
 
++ 5) Zlib 1.2.11
      - Run CMake   
      - Press Configure 
      - Select Visual Studio 15 2017 Win64, press Finish
@@ -94,6 +93,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
      - Delete the share folder that is created in Ext
+
 
 + 6) FFMpeg 3.4.4
      - MSYS2  
@@ -119,8 +119,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
          - make install   
          - Delete the share folder that was created in D:/Development/TrueReality/Ext folder.      
 
-+ 7) LibJpeg 9c   
 
++ 7) LibJpeg 9c
      - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9c folder
      - Run VS2017 x64 Native Tools Command Prompt in Admin mode    
      - Navigate to the jpeg-9c folder
@@ -134,7 +134,6 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
 
 
 + 8) LibTiff 4.0.9
-
      - Run CMake   
      - Press Configure 
      - Select Visual Studio 15 2017 Win64, press Finish
@@ -150,8 +149,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Delete the share folder that is created in Ext    
 
 
-+ 9) LibPng 1.6.32 
-
++ 9) LibPng 1.6.32
      - Run CMake   
      - Press Configure 
      - Select Visual Studio 15 2017 Win64, press Finish
@@ -166,8 +164,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build 
      - Delete the share folder that is created in Ext    
 
-+ 10) GDAL 2.2.4
 
++ 10) GDAL 2.2.4
       - Download GDAL 2.2.4
       - Run VS2017 x64 Native Tools Command Prompt in Admin mode
       - Navigate to the GDAL folder
@@ -175,6 +173,7 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
       - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
       - Delete the data and html folders that are created in Ext    
+
 
 + 11) FreeType 2.9
       - Run CMake   
@@ -188,8 +187,8 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
       - Go to BUILD>Batch Build, select ALL_BUILD Debug and Release, and click Build  
       - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build
 
-+ 12) OpenSceneGraph 3.6.3    
 
++ 12) OpenSceneGraph 3.6.3
       - Run CMake   
       - Press Configure
       - Select Visual Studio 15 2017 Win64, press Finish 
