@@ -17,12 +17,11 @@
 
 For best results, build the dependencies in the order they are listed. Some of them depend on others.    
 
-> [Note]
-All install paths in the processes below use /home/username/TR-Ext as the install path. You will have to change the path to match where you would like the installation to take place.
-
 ## Linux
-> [Notes]
-    You can use any number instead of the 7 in the `make -j7 install` commands below. This is the number of threads used when compiling.
+>[Notes]  
+>  - Before running any of the commands below, make sure you are using the correct version of devtoolset you would like to use. This can be done by running `. /opt/rh/devtoolset-X/enable`, where X is the version number you'd like to use.
+>  - All install paths in the processes below use /home/username/TR-Ext as the install path. You will have to change the path to match where you would like the installation to take place.  
+>  - You can use any number instead of the 7 in the `make -j7 install` commands below. This is the number of threads used when compiling.  
 
 1. GLEW 2.1.0
   * Download GLEW 2.1.0
