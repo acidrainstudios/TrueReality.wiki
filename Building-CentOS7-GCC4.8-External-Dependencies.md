@@ -1,0 +1,1 @@
+CentOS 7.6 Install: Development and Creative Workstation profile, with all options selected
