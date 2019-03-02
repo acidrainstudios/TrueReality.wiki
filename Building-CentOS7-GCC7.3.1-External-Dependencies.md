@@ -1,5 +1,3 @@
-CentOS 7.6 Install: Development and Creative Workstation profile, with all options selected
-
 # Building External Dependencies
 
 ## True Reality v0.1 Dependencies List
@@ -21,8 +19,17 @@ For best results, build the dependencies in the order they are listed. Some of t
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
-Note:
-My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust accordingly. 
+##
+>Note:
+>
+> + Install CentOS 7 with Development and Creative Workstation profile, with all options selected.
+> + To get your CentOS to use GCC 7.3.1, you need to install DevToolset-7 <br>
+> After installing DevToolset, to have it permanently enabled add the following lines to your /home/\<username>/.bashrc <br><br>
+> #Source devtoolset-7 <br>
+> if [ -f /opt/rh/devtoolset-7/enable ]; then <br>
+> &emsp;&emsp;. /opt/rh/devtoolset-7/enable <br>
+> fi <br><br>
+> + My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust accordingly. 
 
 ## Linux
 
