@@ -71,3 +71,27 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Type >make
      - Type >make install
      - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
+
++ 3) Boost 1.66.0
+     - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip)            
+     - Open a terminal in the programs folder
+     - Type >./bootsrap.sh, and press enter.
+     - Type >./b2 install --prefix=/home/maximserebrennik/Desktop/Development/Ext --layout=versioned toolset=gcc link=shared threading=multi runtime-link=shared address-model=64 --without-python runtime-debugging=on debug-symbols=on variant=debug -jxx where xx is the number of cores to use for building. This will build the debug libraries...
+     - Type >./b2 install --prefix=/home/maximserebrennik/Desktop/Development/Ext --layout=versioned toolset=gcc link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx where xx is the number of cores to use for building. This will build the release libraries...
+
++ 4) JSONCpp 1.8.4
+     - Run CMake GUI with the projects CmakeLists.txt
+     - Add /build on the end of your Build path
+     - Click on "Add Entry" and add CMAKE_DEBUG_POSTFIX with type as String and d for the value
+     - Press Configure
+     - Press Yes
+     - Select Unix Makefiles, press Finish
+     - Change CMAKE_BUILD_TYPE to Debug
+     - Change CMAKE_INSTALL_PREFIX to /home/maximserebrennik/Desktop/Development/Ext (This is where my Ext folder is, you need to point your path to yours.)
+     - In BUILD, select BUILD_SHARED_LIBS and deselect BUILD_STATIC_LIBS
+     - In JSONCPP deselect JSONCPP_WITH_TEST, JSONCPP_WITH_POST_BUILD_UNITTEST, JSONCPP_WITH_PKGCONFIG_SUPPORT
+     - Press Configure, Press Generate.
+     - Exit CMake, go to the /build folder
+     - Type >make
+     - Type >make install
+     - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
