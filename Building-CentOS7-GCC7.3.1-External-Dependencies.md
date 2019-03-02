@@ -17,7 +17,7 @@
 + [FreeType 2.9.1](https://sourceforge.net/projects/freetype/files/freetype2/2.9.1/)
 + [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
 
-For best results, build the dependencies in the order they are listed. Some of them depend on others. 
+For best results, build the dependencies in the order they are listed. Some of them depend on the ones that were build before them. 
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
