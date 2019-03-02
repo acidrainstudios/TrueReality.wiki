@@ -219,7 +219,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 
 ##
 ### Final Edits
-Go to your Ext folder and move all files and folders in lib64 to lib. Then delete all folders except bin, lib and include.
+Go to your Ext folder and move all files and folders in lib64 to lib. Then delete all folders except bin, lib and include. <br>
 Place the Ext folder into your TR repo folder before trying to build and install TR. 
 	    
 
