@@ -56,4 +56,18 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Type >make install
      - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
-+ 1) GLEW 2.1.0
++ 2) GLEW 2.1.0
+     - Run CMake GUI with CmakeLists.txt in the build\cmake folder.
+     - Add /build on the end of your Build path
+     - Click on "Add Entry" and add CMAKE_DEBUG_POSTFIX with type as String and d for the value
+     - Click on "Add Entry" and add OpenGL_GL_PREFERENCE with type as String and GLVND for the value
+     - Press Configure
+     - Press Yes
+     - Select Unix Makefiles, press Finish
+     - Change CMAKE_BUILD_TYPE to Debug
+     - Change CMAKE_INSTALL_PREFIX to /home/maximserebrennik/Desktop/Development/Ext (This is where my Ext folder is, you need to point your path to yours.)
+     - Press Configure, Press Generate.
+     - Exit CMake, go to the /build/cmake folder
+     - Type >make
+     - Type >make install
+     - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
