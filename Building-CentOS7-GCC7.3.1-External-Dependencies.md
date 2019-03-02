@@ -1,6 +1,6 @@
 # Building External Dependencies
 
-## True Reality v0.1 Dependencies List
+## True Reality v0.2-Dev Dependencies List
 
 + [Yasm 1.3.0](https://github.com/yasm/yasm/tree/v1.3.0)
 + [SDL 2.0.9](https://www.libsdl.org/release/SDL2-2.0.9.tar.gz)
@@ -35,10 +35,25 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 > + Build Debug libraries before Release because some projects will build separate debug and release libs but still overwrite software and tool files form one binary build to another, and it's preferable to have those in Release builds over Debug
 > + My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust your path accordingly. 
 > + Every time you open a terminal for a build, before running CMake run the following export commands with your Ext folder path: <br><br>
-> &emsp; export PATH=/home/maximserebrennik/Desktop/Development/Ext:/home/maximserebrennik/Desktop/Development/Ext/bin:/home/maximserebrennik/Desktop/Development/Ext/include:/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$PATH <br><br>
-> &emsp; export LD_LIBRARY_PATH=/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$LD_LIBRARY_PATH
+> export PATH=/home/maximserebrennik/Desktop/Development/Ext:/home/maximserebrennik/Desktop/Development/Ext/bin:/home/maximserebrennik/Desktop/Development/Ext/include:/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$PATH <br><br>
+> export LD_LIBRARY_PATH=/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$LD_LIBRARY_PATH
 
 
 ## Linux
+
++ 1) Yasm 1.3.0
+     - Run CMake GUI with the projects CmakeLists.txt
+     - Add /build on the end of your Build path
+     - Click on "Add Entry" and add CMAKE_DEBUG_POSTFIX with type as String and d for the value
+     - Press Configure
+     - Press Yes
+     - Select Unix Makefiles, press Finish
+     - Change CMAKE_BUILD_TYPE to Debug
+     - Change CMAKE_INSTALL_PREFIX to /home/maximserebrennik/Desktop/Development/Ext (This is where my Ext folder is, you need to point your path to yours.) 
+     - Press Configure, Press Generate.
+     - Exit CMake, go to the /build folder
+     - Type >make
+     - Type >make install
+     - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
 + 1) GLEW 2.1.0
