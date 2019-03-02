@@ -217,7 +217,9 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
       - Type >make install
       - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
-	Final Edits
-            Delete share etc 
-	    Copy lib64 to lib, delete lib64
+##
+### Final Edits
+Go to your Ext folder and move all files and folders in lib64 to lib. Then delete all folders except bin, lib and include.
+Place the Ext folder into your TR repo folder before trying to build and install TR. 
+	    
 
