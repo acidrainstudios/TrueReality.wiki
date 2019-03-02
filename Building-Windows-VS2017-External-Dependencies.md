@@ -1,6 +1,6 @@
 # Building External Dependencies
 
-## True Reality v0.1 Dependencies List
+## True Reality v0.2-Dev Dependencies List
 
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
 + [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
