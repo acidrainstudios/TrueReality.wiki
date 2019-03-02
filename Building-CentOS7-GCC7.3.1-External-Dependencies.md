@@ -31,8 +31,8 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 > if [ -f /opt/rh/devtoolset-7/enable ]; then <br>
 > &emsp;&emsp;. /opt/rh/devtoolset-7/enable <br>
 > fi <br><br>
-> + Make sure you download tar or gz files not Zip. Linux does not know how to handle certain line endings after unziping code files from a Zip archive and introduces build errors.
-> + Build Debug libraries before Release because some projects will build separate debug and release libs but still overwrite software and tool files form one binary build to another, and it's preferable to have those in Release builds over Debug
+> + Make sure you download tar or gz files for all dependencies not Zip. Linux does not know how to handle certain line endings after unziping code files from a Zip archive and introduces build errors.
+> + Build Debug libraries before Release because some projects will build separate debug and release libs but still overwrite software and tool files from one binary build to another, and it's preferable to have those in Release builds over Debug
 > + My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust your path accordingly. 
 > + Every time you open a terminal for a build, before running CMake run the following export commands with your Ext folder path: <br><br>
 > export PATH=/home/maximserebrennik/Desktop/Development/Ext:/home/maximserebrennik/Desktop/Development/Ext/bin:/home/maximserebrennik/Desktop/Development/Ext/include:/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$PATH <br><br>
