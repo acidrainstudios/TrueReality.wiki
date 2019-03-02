@@ -1,1 +1,29 @@
 CentOS 7.6 Install: Development and Creative Workstation profile, with all options selected
+
+# Building External Dependencies
+
+## True Reality v0.1 Dependencies List
+
++ [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
++ [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
++ [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
++ [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
++ [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
++ [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
++ [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
++ [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
++ [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/older-releases/1.6.32/)  
++ [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
++ [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
++ [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
+
+For best results, build the dependencies in the order they are listed. Some of them depend on others. 
+
+First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
+
+Note:
+My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust accordingly. 
+
+## Linux
+
++ 1) GLEW 2.1.0
