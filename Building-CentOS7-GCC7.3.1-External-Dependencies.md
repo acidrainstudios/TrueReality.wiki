@@ -198,4 +198,26 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
       - Type >make install
       - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
++ 13) OpenSceneGraph 3.6.3
+      - Run CMake GUI with the projects CmakeLists.txt
+      - Add /build on the end of your Build path
+      - Press Configure
+      - Press Yes
+      - Select Unix Makefiles, press Finish
+      - Change CMAKE_BUILD_TYPE to Debug
+      - Change CMAKE_INSTALL_PREFIX to /home/maximserebrennik/Desktop/Development/Ext (This is where my Ext folder is, you need to point your path to yours.)
+      - Turn off OSG_USE_FLOAT_BOUNDINGBOX and OSG_USE_FLOAT_BOUNDINGSPHERE
+      - Fix ZLib paths if needed
+      - Fix TIFF paths if needed
+      - Fix PNG paths if needed
+      - Fix FFMpeg paths if needed
+      - Press Configure, Press Generate.
+      - Exit CMake, go to the /build folder
+      - Type >make -jxx where xx is the number of cores to use for building.
+      - Type >make install
+      - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
+
+	Final Edits
+            Delete share etc 
+	    Copy lib64 to lib, delete lib64
 
