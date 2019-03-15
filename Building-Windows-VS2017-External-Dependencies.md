@@ -3,7 +3,7 @@
 ## True Reality v0.2-Dev Dependencies List
 
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
-+ [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
++ [Boost 1.69.0](https://dl.bintray.com/boostorg/release/1.69.0/source/) 
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
@@ -20,7 +20,8 @@ For best results, build the dependencies in the order they are listed. Some of t
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
 Note:
-My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you need to adjust accordingly. 
+My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you need to adjust accordingly.
+We suggest placing the Ext folder in your TR directory, the same place where you are pointing with %TR_ROOT%  
 
 ## Windows
 
@@ -37,17 +38,12 @@ My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere els
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build      
 
 
-+ 2) Boost 1.66.0  
-     - Download the Boost source files, we are using v1.66.0 (boost_1_66_0.zip) 
-     - Open boost_1_66_0\boost\config\compiler\visualc.hpp 
-     - On line 330 Change 1911 to 1914 so the line reads: #if (_MSC_VER > 1914)
++ 2) Boost 1.69.0  
+     - Download the Boost source files, we are using v1.69.0 (boost_1_69_0.zip)
      - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
-     - Type in bootsrap.bat, and press enter.   
-     - Type in b2 --build-type=complete toolset=msvc-14.1 link=shared threading=multi runtime-link=shared address-model=64 --without-python -jxx  where xx is the number of cores to use for building.    
-     - Two folders will be created, bin.2 and stage.   
-     - Copy boost_1_66_0/stage/lib/\*.* to D:/Development/TrueReality/Ext/bin    
-     - Copy boost_1_66_0/boost to D:/Development/TrueReality/Ext/include 
-
+     - Type in >bootsrap.bat, and press enter. 
+     - Type in >b2 tools/bcp and press enter.
+     - Type in >dist\bin\bcp.exe --namespace=trBoost --scan --boost=. %TR_ROOT%\src\trBase\UniqueId.cpp %TR_ROOT%\include\trBase\UniqueId.h %TR_ROOT%\Ext\include  and  press enter.
          
 + 3) JSONCpp 1.8.4  
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
