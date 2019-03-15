@@ -21,7 +21,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 
 ##
 >Note:<br>
->Our Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you will need to adjust accordingly.
+>Our Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you will need to adjust accordingly.<br>
 >We suggest placing the Ext folder in your TR directory, the same place where you are pointing with %TR_ROOT%. This document will assume you placed the Ext folder in %TR_ROOT%\Ext
 
 ## Windows
