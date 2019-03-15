@@ -19,9 +19,10 @@ For best results, build the dependencies in the order they are listed. Some of t
 
 First, Setup all the [TR Environmental Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables)   
 
-Note:
-My Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you will need to adjust accordingly.
-We suggest placing the Ext folder in your TR directory, the same place where you are pointing with %TR_ROOT%. This document will assume you placed the Ext folder in %TR_ROOT%\Ext
+##
+>Note:
+>Our Ext folder is on D:/Development/TrueReality/Ext   Yours will be somewhere else, so you will need to adjust accordingly.
+>We suggest placing the Ext folder in your TR directory, the same place where you are pointing with %TR_ROOT%. This document will assume you placed the Ext folder in %TR_ROOT%\Ext
 
 ## Windows
 
