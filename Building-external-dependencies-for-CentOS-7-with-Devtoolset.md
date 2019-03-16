@@ -9,7 +9,7 @@
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4)
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11)
 + [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
-+ [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
++ [LibJpeg 9c](http://www.ijg.org/files/jpegsrc.v9c.tar.gz)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/older-releases/1.6.32/)
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/)
@@ -117,5 +117,15 @@ For best results, build the dependencies in the order they are listed. Some of t
        unzip FFmpeg-n3.4.4.zip
        cd FFmpeg-n3.4.4
        ./configure --arch=x86_64 --enable-shared --enable-x86asm --enable-asm --disable-static --enable-ffplay --prefix=/home/username/TR-Ext
+       make -j7 install
+    ```
+
+8. LibJpeg 9c
+  * Download jpeg-9c
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       tar -zxvf jpegsrc.v9c.tar.gz
+       cd jpeg-9c
+       ./configure --prefix=/home/username/TR-Ext
        make -j7 install
     ```
