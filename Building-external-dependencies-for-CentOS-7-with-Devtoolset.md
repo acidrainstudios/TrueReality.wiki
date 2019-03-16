@@ -129,3 +129,18 @@ For best results, build the dependencies in the order they are listed. Some of t
        ./configure --prefix=/home/username/TR-Ext
        make -j7 install
     ```
+
+9. LibPng
+  * Download libpng-1.6.32
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       tar -zxvf libpng-1.6.32.tar.gz
+       cd libpng-1.6.32
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
