@@ -34,9 +34,10 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 > + Make sure you download tar or gz files for all dependencies not Zip. Linux does not know how to handle certain line endings after unziping code files from a Zip archive and introduces build errors.
 > + Build Debug libraries before Release because some projects will build separate debug and release libs but still overwrite software and tool files from one binary build to another, and it's preferable to have those in Release builds over Debug
 > + My Ext folder is on /home/maximserebrennik/Desktop/Development/Ext   Yours will be somewhere else, so you need to adjust your path accordingly. 
+> + We suggest placing the Ext folder in your TR directory, the same place where you are pointing with $TR_ROOT. This document will assume you placed the Ext folder in $TR_ROOT/Ext. 
 > + Every time you open a terminal for a build, before running CMake run the following export commands with your Ext folder path: <br><br>
-> export PATH=/home/maximserebrennik/Desktop/Development/Ext:/home/maximserebrennik/Desktop/Development/Ext/bin:/home/maximserebrennik/Desktop/Development/Ext/include:/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$PATH <br><br>
-> export LD_LIBRARY_PATH=/home/maximserebrennik/Desktop/Development/Ext/lib:/home/maximserebrennik/Desktop/Development/Ext/lib64:$LD_LIBRARY_PATH
+> export PATH=$TR_ROOT/Ext:$TR_ROOT/Ext/bin:$TR_ROOT/Ext/include:$TR_ROOT/Ext/lib:$TR_ROOT/Ext/lib64:$PATH <br><br>
+> export LD_LIBRARY_PATH=$TR_ROOT/Ext/lib:$TR_ROOT/Ext/lib64:$LD_LIBRARY_PATH
 
 
 ## Linux
