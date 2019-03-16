@@ -8,10 +8,10 @@
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1)
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4)
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11)
-+ [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
++ [FFMpeg n3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsrc.v9c.tar.gz)
-+ [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/older-releases/1.6.32/)
++ [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/)
 + [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
 + [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
@@ -110,7 +110,7 @@ For best results, build the dependencies in the order they are listed. Some of t
        make -j7 install
     ```
 
-7. FFmpeg 3.4.4
+7. FFmpeg n3.4.4
   * Download FFmpeg n3.4.4
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
@@ -121,7 +121,7 @@ For best results, build the dependencies in the order they are listed. Some of t
     ```
 
 8. LibJpeg 9c
-  * Download jpeg-9c
+  * Download LibJpeg 9c
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
        tar -zxvf jpegsrc.v9c.tar.gz
@@ -130,12 +130,27 @@ For best results, build the dependencies in the order they are listed. Some of t
        make -j7 install
     ```
 
-9. LibPng
-  * Download libpng-1.6.32
+9. LibPng 1.6.32
+  * Download LibPng 1.6.32
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
        tar -zxvf libpng-1.6.32.tar.gz
        cd libpng-1.6.32
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
+
+10. LibTiff 4.0.9
+  * Download LibTiff 4.0.9
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       unzip tiff-4.0.9.zip
+       cd tiff-4.0.9
        mkdir {build-release,build-debug}
        cd build-debug
        cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
