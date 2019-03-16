@@ -109,3 +109,13 @@ For best results, build the dependencies in the order they are listed. Some of t
        cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
+
+7. FFmpeg 3.4.4
+  * Download FFmpeg n3.4.4
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       unzip FFmpeg-n3.4.4.zip
+       cd FFmpeg-n3.4.4
+       ./configure --arch=x86_64 --enable-shared --enable-x86asm --enable-asm --disable-static --enable-ffplay --prefix=/home/username/TR-Ext
+       make -j7 install
+    ```
