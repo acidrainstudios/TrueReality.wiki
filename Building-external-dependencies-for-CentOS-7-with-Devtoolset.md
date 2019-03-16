@@ -170,3 +170,18 @@ For best results, build the dependencies in the order they are listed. Some of t
        make -j7
        make install
     ```
+
+12. FreeType 2.9.1
+  * Download FreeType 2.9.1
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       tar -zxvf freetype-2.9.1.tar.gz
+       cd freetype-2.9.1
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
