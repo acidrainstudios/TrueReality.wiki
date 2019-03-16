@@ -16,12 +16,12 @@
 + [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
 + [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
 
-For best results, build the dependencies in the order they are listed. Some of them depend on others.    
+For best results, build the dependencies in the order they are listed. Some of them depend on others. Furthermore, some compilations require environment variables to be set. Please verify you have setup all the [TR Environment Variables](https://github.com/acidrainstudios/TrueReality/wiki/TR-Environmental-Variables) first.
 
 ## Linux
 >[Notes]  
 >  - Before running any of the commands below, make sure you are using the correct version of devtoolset you would like to use. This can be done by running `. /opt/rh/devtoolset-X/enable`, where X is the version number you'd like to use.
->  - All install paths in the processes below use /home/username/TR-Ext as the install path. You will have to change the path to match where you would like the installation to take place.  
+>  - All install paths in the processes below use "$TR_ROOT/Ext" as the install path. You will have to make sure the environment variables are setup for Linux before running this command.  
 >  - You can use any number instead of the 7 in the `make -j7 install` commands below. This is the number of threads used when compiling.  
 
 1. YASM 1.3.0
@@ -32,10 +32,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd yasm-1.3.0
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
 
@@ -47,10 +47,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd glew-2.1.0
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../build/cmake
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../build/cmake
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Release ../build/cmake
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Release ../build/cmake
        make -j7 install
     ```
 
@@ -73,10 +73,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd jsoncpp-1.8.4
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
 
@@ -88,10 +88,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd googletest-release-1.8.1
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
 
@@ -103,10 +103,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd zlib-1.2.11
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
 
@@ -116,7 +116,7 @@ For best results, build the dependencies in the order they are listed. Some of t
     ```bash
        unzip FFmpeg-n3.4.4.zip
        cd FFmpeg-n3.4.4
-       ./configure --arch=x86_64 --enable-shared --enable-x86asm --enable-asm --disable-static --enable-ffplay --prefix=/home/username/TR-Ext
+       ./configure --arch=x86_64 --enable-shared --enable-x86asm --enable-asm --disable-static --enable-ffplay --prefix=$TR_ROOT/Ext
        make -j7 install
     ```
 
@@ -126,7 +126,7 @@ For best results, build the dependencies in the order they are listed. Some of t
     ```bash
        tar -zxvf jpegsrc.v9c.tar.gz
        cd jpeg-9c
-       ./configure --prefix=/home/username/TR-Ext
+       ./configure --prefix=$TR_ROOT/Ext
        make -j7 install
     ```
 
@@ -138,9 +138,9 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd libpng-1.6.32
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
