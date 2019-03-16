@@ -94,3 +94,18 @@ For best results, build the dependencies in the order they are listed. Some of t
        cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
+
+6. Zlib 1.2.11
+  * Download zlib 1.2.11
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       unzip zlib-1.2.11.zip
+       cd zlib-1.2.11
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
