@@ -159,3 +159,14 @@ For best results, build the dependencies in the order they are listed. Some of t
        cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
+
+11. GDAL 2.2.4
+  * Download GDAL 2.2.4
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       tar -zxvf gdal-2.2.4.tar.gz
+       cd gdal-2.2.4
+       ./configure --prefix=$TR_ROOT/Ext
+       make -j7
+       make install
+    ```
