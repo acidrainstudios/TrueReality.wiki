@@ -47,10 +47,10 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd glew-2.1.0
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../build/cmake
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Release ../build/cmake
        make -j7 install
     ```
 
