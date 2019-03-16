@@ -2,16 +2,17 @@
 
 ## True Reality v0.1 Dependencies List
 
++ [YASM 1.3.0](https://github.com/yasm/yasm/tree/v1.3.0)
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
-+ [Boost 1.66.0](https://dl.bintray.com/boostorg/release/1.66.0/source/) 
-+ [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
-+ [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
-+ [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
++ [Boost 1.69.0](https://dl.bintray.com/boostorg/release/1.69.0/source/)
++ [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1)
++ [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4)
++ [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11)
 + [FFMpeg 3.4.4](https://github.com/FFmpeg/FFmpeg/tree/n3.4.4)
 + [LibJpeg 9c](http://www.ijg.org/files/jpegsr9c.zip)
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
-+ [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/older-releases/1.6.32/)  
-+ [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
++ [LibPng 1.6.32](https://sourceforge.net/projects/libpng/files/libpng16/older-releases/1.6.32/)
++ [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/)
 + [FreeType 2.9](https://sourceforge.net/projects/freetype/files/freetype2/2.9/)
 + [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
 
@@ -23,7 +24,22 @@ For best results, build the dependencies in the order they are listed. Some of t
 >  - All install paths in the processes below use /home/username/TR-Ext as the install path. You will have to change the path to match where you would like the installation to take place.  
 >  - You can use any number instead of the 7 in the `make -j7 install` commands below. This is the number of threads used when compiling.  
 
-1. GLEW 2.1.0
+1. YASM 1.3.0
+  * Download YASM 1.3.0
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       unzip yasm-1.3.0.zip
+       cd yasm-1.3.0
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
+
+2. GLEW 2.1.0
   * Download GLEW 2.1.0
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
@@ -38,17 +54,18 @@ For best results, build the dependencies in the order they are listed. Some of t
        make -j7 install
     ```
 
-2. Boost 1.66.0
-  * Download Boost 1.66.0
+3. Boost 1.69.0
+  * Download Boost 1.69.0
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
-       tar -zxvf boost_1_66_0.tar.gz
-       cd boost_1_66_0
-       ./bootstrap.sh --prefix=/home/username/TR-Ext
-       ./b2 --build-type=complete link=shared --layout=versioned threading=multi runtime-link=shared address-model=64 --without-python -j7 install
+       tar -zxvf boost_1_69_0.tar.gz
+       cd boost_1_69_0
+       ./bootstrap.sh
+       ./b2 tools/bcp
+       ./dist/bin/bcp --namespace=trBoost --scan --boost=. $TR_ROOT/src/trBase/UniqueId.cpp $TR_ROOT/include/trBase/UniqueId.h $TR_ROOT/Ext/include
     ```
 
-3. Jsoncpp 1.8.4
+4. Jsoncpp 1.8.4
   * Download Jsoncpp 1.8.4
   * In terminal, go to the folder in which you downloaded the source and run the following:
     ```bash
@@ -62,3 +79,5 @@ For best results, build the dependencies in the order they are listed. Some of t
        cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF ../
        make -j7 install
     ```
+
+5. 
