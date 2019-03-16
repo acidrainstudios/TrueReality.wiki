@@ -80,4 +80,17 @@ For best results, build the dependencies in the order they are listed. Some of t
        make -j7 install
     ```
 
-5. 
+5. Google Test 1.8.1
+  * Download Google Test 1.8.1
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       tar -zxvf googletest-release-1.8.1.tar.gz
+       cd googletest-release-1.8.1
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=/home/username/TR-Ext -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
