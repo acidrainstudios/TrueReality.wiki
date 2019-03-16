@@ -179,9 +179,24 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd freetype-2.9.1
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
+       make -j7 install
+    ```
+
+13. Open Scene Graph 3.6.3
+  * Download Open Scene Graph 3.6.3
+  * In terminal, go to the folder in which you downloaded the source and run the following:
+    ```bash
+       unzip OpenSceneGraph-OpenSceneGraph-3.6.3.zip
+       cd OpenSceneGraph-OpenSceneGraph-3.6.3
+       mkdir {build-release,build-debug}
+       cd build-debug
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DOSG_USE_FLOAT_BOUNDINGBOX=OFF -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       make -j7 install
+       cd ../build-release
+       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DOSG_USE_FLOAT_BOUNDINGBOX=OFF -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
        make -j7 install
     ```
