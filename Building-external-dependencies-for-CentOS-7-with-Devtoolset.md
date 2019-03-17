@@ -304,7 +304,7 @@ For best results, build the dependencies in the order they are listed. Some of t
           -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include/freetype2 \
           -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a \
           -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a \
-          -DOpenGL_GL_PREFERENCE=GLVND \
+          -DOpenGL_GL_PREFERENCE=LEGACY \
           -DOSG_GL3_AVAILABLE=ON \
           -DOSG_USE_FLOAT_BOUNDINGBOX=OFF \
           -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF \
@@ -327,7 +327,7 @@ For best results, build the dependencies in the order they are listed. Some of t
           -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include/freetype2 \
           -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a \
           -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a \
-          -DOpenGL_GL_PREFERENCE=GLVND \
+          -DOpenGL_GL_PREFERENCE=LEGACY \
           -DOSG_GL3_AVAILABLE=ON \
           -DOSG_USE_FLOAT_BOUNDINGBOX=OFF \
           -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF \
