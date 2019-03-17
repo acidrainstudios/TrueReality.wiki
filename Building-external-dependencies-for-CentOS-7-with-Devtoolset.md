@@ -32,10 +32,17 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd yasm-1.3.0
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
     ```
 
@@ -47,10 +54,19 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd glew-2.1.0
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../build/cmake
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../build/cmake
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Release ../build/cmake
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../build/cmake
        make -j7 install
     ```
 
@@ -62,7 +78,13 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd boost_1_69_0
        ./bootstrap.sh
        ./b2 tools/bcp
-       ./dist/bin/bcp --namespace=trBoost --scan --boost=. $TR_ROOT/src/trBase/UniqueId.cpp $TR_ROOT/include/trBase/UniqueId.h $TR_ROOT/Ext/include
+       ./dist/bin/bcp \
+          --boost=. \
+          --namespace=trBoost \
+          --scan \
+          $TR_ROOT/src/trBase/UniqueId.cpp \
+          $TR_ROOT/include/trBase/UniqueId.h \
+          $TR_ROOT/Ext/include
     ```
 
 4. Jsoncpp 1.8.4
@@ -73,10 +95,29 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd jsoncpp-1.8.4
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DBUILD_SHARED_LIBS=ON \
+          -DBUILD_STATIC_LIBS=OFF \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DJSONCPP_WITH_TESTS=OFF \
+          -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF \
+          -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF \
+          -DJSONCPP_WITH_CMAKE_PACKAGE=OFF \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=OFF -DJSONCPP_WITH_TESTS=OFF -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF -DJSONCPP_WITH_CMAKE_PACKAGE=OFF -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DBUILD_SHARED_LIBS=ON \
+          -DBUILD_STATIC_LIBS=OFF \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DJSONCPP_WITH_TESTS=OFF \
+          -DJSONCPP_WITH_POST_BUILD_UNITTEST=OFF \
+          -DJSONCPP_WITH_PKGCONFIG_SUPPORT=OFF \
+          -DJSONCPP_WITH_CMAKE_PACKAGE=OFF \
+          ../
        make -j7 install
     ```
 
@@ -88,10 +129,17 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd googletest-release-1.8.1
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
     ```
 
@@ -103,10 +151,18 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd zlib-1.2.11
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          ../
        make -j7 install
     ```
 
@@ -116,7 +172,14 @@ For best results, build the dependencies in the order they are listed. Some of t
     ```bash
        unzip FFmpeg-n3.4.4.zip
        cd FFmpeg-n3.4.4
-       ./configure --arch=x86_64 --enable-shared --enable-x86asm --enable-asm --disable-static --enable-ffplay --prefix=$TR_ROOT/Ext
+       ./configure \
+          --arch=x86_64 \
+          --disable-static \
+          --enable-shared \
+          --enable-x86asm \
+          --enable-asm \
+          --enable-ffplay \
+          --prefix=$TR_ROOT/Ext
        make -j7 install
     ```
 
@@ -138,10 +201,19 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd libpng-1.6.32
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../
        make -j7 install
     ```
 
@@ -153,10 +225,19 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd tiff-4.0.9
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          ../
        make -j7 install
     ```
 
@@ -179,10 +260,31 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd freetype-2.9.1
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DCMAKE_C_FLAGS=-fPIC \
+          -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so \
+          -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so \
+          -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so \
+          -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DCMAKE_C_FLAGS=-fPIC -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DCMAKE_C_FLAGS=-fPIC \
+          -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so \
+          -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so \
+          -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so \
+          -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so \
+          ../
        make -j7 install
     ```
 
@@ -194,9 +296,50 @@ For best results, build the dependencies in the order they are listed. Some of t
        cd OpenSceneGraph-OpenSceneGraph-3.6.3
        mkdir {build-release,build-debug}
        cd build-debug
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DOSG_USE_FLOAT_BOUNDINGBOX=OFF -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEBUG_POSTFIX=d ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Debug \
+          -DCMAKE_DEBUG_POSTFIX=d \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include \
+          -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include/freetype2 \
+          -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a \
+          -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          -DOSG_GL3_AVAILABLE=ON \
+          -DOSG_USE_FLOAT_BOUNDINGBOX=OFF \
+          -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF \
+          -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so \
+          -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so \
+          -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so \
+          -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so \
+          -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so \
+          -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so \
+          ../
        make -j7 install
        cd ../build-release
-       cmake -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext -DOpenGL_GL_PREFERENCE=GLVND -DOSG_USE_FLOAT_BOUNDINGBOX=OFF -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so -DCMAKE_BUILD_TYPE=Release ../
+       cmake \
+          -DCMAKE_BUILD_TYPE=Release \
+          -DCMAKE_INSTALL_PREFIX=$TR_ROOT/Ext \
+          -DFREETYPE_INCLUDE_DIR_freetype2=$TR_ROOT/Ext/include \
+          -DFREETYPE_INCLUDE_DIR_ft2build=$TR_ROOT/Ext/include/freetype2 \
+          -DFREETYPE_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libfreetyped.a \
+          -DFREETYPE_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libfreetype.a \
+          -DOpenGL_GL_PREFERENCE=GLVND \
+          -DOSG_GL3_AVAILABLE=ON \
+          -DOSG_USE_FLOAT_BOUNDINGBOX=OFF \
+          -DOSG_USE_FLOAT_BOUNDINGSPHERE=OFF \
+          -DPNG_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libpng16d.so \
+          -DPNG_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libpng16.so \
+          -DPNG_PNG_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DTIFF_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DTIFF_LIBRARY_DEBUG=$TR_ROOT/Ext/lib64/libtiffd.so \
+          -DTIFF_LIBRARY_RELEASE=$TR_ROOT/Ext/lib64/libtiff.so \
+          -DZLIB_INCLUDE_DIR=$TR_ROOT/Ext/include \
+          -DZLIB_LIBRARY_DEBUG=$TR_ROOT/Ext/lib/libzd.so \
+          -DZLIB_LIBRARY_RELEASE=$TR_ROOT/Ext/lib/libz.so \
+          ../
        make -j7 install
     ```
