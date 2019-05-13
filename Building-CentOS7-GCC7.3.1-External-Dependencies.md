@@ -80,6 +80,11 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Type in >./b2 tools/bcp and press enter.
      - Type in >./dist/bin/bcp --namespace=trBoost --scan --boost=. $TR_ROOT/src/trBase/UniqueId.cpp $TR_ROOT/include/trBase/UniqueId.h $TR_ROOT/Ext/include and press enter.
 
+     - Type in >./dist/bin/bcp --namespace=bID --scan --boost=. ./UniqueId.h ./Output
+     in VSCode, open the folder and replace all strings that match boost/ with bID/
+     rename the boost folder to bID
+
+
 + 4) JSONCpp 1.8.4
      - Run CMake GUI with the projects CmakeLists.txt
      - Add /build on the end of your Build path
