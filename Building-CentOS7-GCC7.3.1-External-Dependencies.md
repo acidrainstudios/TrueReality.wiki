@@ -5,7 +5,7 @@
 + [Yasm 1.3.0](https://github.com/yasm/yasm/tree/v1.3.0)
 + [SDL 2.0.9](https://www.libsdl.org/release/SDL2-2.0.9.tar.gz)
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
-+ [Boost 1.69.0](https://dl.bintray.com/boostorg/release/1.69.0/source/) 
++ [Boost 1.70.0](https://dl.bintray.com/boostorg/release/1.70.0/source/) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
@@ -73,17 +73,16 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Type >make install
      - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
-+ 3) Boost 1.69.0
-     - Download the Boost source files, we are using v1.69.0 (boost_1_69_0.zip)            
++ 3) Boost 1.70.0
+     - If you prefer to use a prepped version of this dependency, it can be downloaded on the release page. 
+     - If you prefer to build this from scratch:  
+     - Download the Boost source files, we are using v1.70.0 (boost_1_70_0.tar.gz)            
      - Open a terminal in the programs folder
      - Type in >./bootsrap.sh, and press enter.
      - Type in >./b2 tools/bcp and press enter.
-     - Type in >./dist/bin/bcp --namespace=trBoost --scan --boost=. $TR_ROOT/src/trBase/UniqueId.cpp $TR_ROOT/include/trBase/UniqueId.h $TR_ROOT/Ext/include and press enter.
-
-     - Type in >./dist/bin/bcp --namespace=bID --scan --boost=. ./UniqueId.h ./Output
-     in VSCode, open the folder and replace all strings that match boost/ with bID/
-     rename the boost folder to bID
-
+     - Type in >./dist/bin/bcp --namespace=bID --scan --boost=. $TR_ROOT/include/trBase/UniqueIdBoost.h $TR_ROOT/Ext/include and  press enter.
+     - Rename the boost folder that was created in the Ext folder to bID
+     - In your favorite text editor (We use VS Code) open the bID folder and do a search and replace in all files of boost/ to bID/   You should get around 3202 replacements in 1062 files.
 
 + 4) JSONCpp 1.8.4
      - Run CMake GUI with the projects CmakeLists.txt
