@@ -3,7 +3,7 @@
 ## True Reality v0.2-Dev Dependencies List
 
 + [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
-+ [Boost 1.69.0](https://dl.bintray.com/boostorg/release/1.69.0/source/) 
++ [Boost 1.70.0](https://dl.bintray.com/boostorg/release/1.70.0/source/) 
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
 + [Zlib 1.2.11](https://github.com/madler/zlib/tree/v1.2.11) 
@@ -39,12 +39,16 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Go to BUILD>Batch Build, click Deselect All, select INSTALL Debug and Release, and click Build      
 
 
-+ 2) Boost 1.69.0  
-     - Download the Boost source files, we are using v1.69.0 (boost_1_69_0.zip)
++ 2) Boost 1.70.0
+     - If you prefer to use a prepped version of this dependency, it can be downloaded on the release page. 
+     - If you prefer to build this from scratch:  
+     - Download the Boost source files, we are using v1.70.0 (boost_1_70_0.zip)
      - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
      - Type in >bootsrap.bat, and press enter. 
      - Type in >b2 tools/bcp and press enter.
-     - Type in >dist\bin\bcp.exe --namespace=trBoost --scan --boost=. %TR_ROOT%\src\trBase\UniqueId.cpp %TR_ROOT%\include\trBase\UniqueId.h %TR_ROOT%\Ext\include  and  press enter.
+     - Type in >dist\bin\bcp.exe --namespace=bID --scan --boost=. %TR_ROOT%\include\trBase\UniqueIdBoost.h %TR_ROOT%\Ext\include and  press enter.
+     - Rename the boost folder that was created in the Ext folder to bID
+     - In your favorite text editor (We use VS Code) open the bID folder and do a search and replace in all files of boost/ to bID/   You should get around 3202 replacements in 1062 files. 
          
 + 3) JSONCpp 1.8.4  
      - Open CmakeLists.txt. After all the OPTION settings, after line 14, add SET (CMAKE_DEBUG_POSTFIX  "d")  
