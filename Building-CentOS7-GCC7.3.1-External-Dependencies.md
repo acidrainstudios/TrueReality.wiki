@@ -82,7 +82,8 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - Type in >./b2 tools/bcp and press enter.
      - Type in >./dist/bin/bcp --namespace=bID --scan --boost=. $TR_ROOT/include/trBase/UniqueIdBoost.h $TR_ROOT/Ext/include and  press enter.
      - Rename the boost folder that was created in the Ext folder to bID
-     - In your favorite text editor (We use VS Code) open the bID folder and do a search and replace in all files of boost/ to bID/   You should get around 3202 replacements in 1062 files.
+     - In your favorite text editor (We use Visual Studio) open the bID folder and do a search and replace in all files for boost/ and change it to bID/  
+     - Next, do a replace on all files searching for BOOST_ and changing it to BID_
 
 + 4) JSONCpp 1.8.4
      - Run CMake GUI with the projects CmakeLists.txt
