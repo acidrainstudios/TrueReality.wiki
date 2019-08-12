@@ -15,7 +15,7 @@
 + [LibTiff 4.0.9](https://download.osgeo.org/libtiff/tiff-4.0.9.zip)
 + [GDAL 2.2.4](https://download.osgeo.org/gdal/2.2.4/) 
 + [FreeType 2.9.1](https://sourceforge.net/projects/freetype/files/freetype2/2.9.1/)
-+ [OpenSceneGraph 3.6.3](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.3)
++ [OpenSceneGraph 3.6.4](https://github.com/openscenegraph/OpenSceneGraph/tree/OpenSceneGraph-3.6.4)
 
 For best results, build the dependencies in the order they are listed. Some of them depend on the ones that were build before them. 
 
@@ -204,7 +204,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
       - Type >make install
       - Repeat the build procedure but change CMAKE_BUILD_TYPE to Release to generate release libraries
 
-+ 13) OpenSceneGraph 3.6.3
++ 13) OpenSceneGraph 3.6.4
       - Run CMake GUI with the projects CmakeLists.txt
       - Add /build on the end of your Build path
       - Press Configure
