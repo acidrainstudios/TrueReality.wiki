@@ -67,13 +67,13 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
       
 
 + 4) Google Test 1.8.1 
-     - Open CMakeLists.txt and add
-           #Sets the postfix on libraries. 
-           set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)   
-       on the line after project( googletest-distribution ) command. 
+     - Open CMakeLists.txt and add<br>
+           #Sets the postfix on libraries.<br> 
+           set (CMAKE_DEBUG_POSTFIX "d" CACHE STRING "Set Debug library postfix" FORCE)
+<br>       on the line after line 7: project( googletest-distribution ) command. 
      - Run CMake 
      - Press Configure 
-     - Select Visual Studio 15 2017 Win64, press Finish 
+     - Select Visual Studio 16 2019, press Finish 
      - In BUILD select BUILD_SHARED_LIBS  
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release  
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.) 
@@ -86,7 +86,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 + 5) Zlib 1.2.11
      - Run CMake   
      - Press Configure 
-     - Select Visual Studio 15 2017 Win64, press Finish
+     - Select Visual Studio 16 2019, press Finish
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
      - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
      - In INSTALL change all paths to point to your Ext folder.  C:\Program Files\Zlib\bin to D:/Development/TrueReality/Ext/bin, etc etc
