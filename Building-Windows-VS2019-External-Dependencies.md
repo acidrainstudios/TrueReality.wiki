@@ -43,7 +43,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
      - If you prefer to use a prepped version of this dependency, it can be downloaded on the release page. 
      - If you prefer to build this from scratch:  
      - Download the Boost source files, we are using v1.70.0 (boost_1_70_0.zip)
-     - Open VS2017 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
+     - Open VS2019 x64 Native Tools Command Prompt as Administrator, and maneuver to the Boost folder.   
      - Type in >bootsrap.bat, and press enter. 
      - Type in >b2 tools/bcp and press enter.
      - Type in >dist\bin\bcp.exe --namespace=bID --scan --boost=. %TR_ROOT%\include\trBase\UniqueIdBoost.h %TR_ROOT%\Ext\include and  press enter.
