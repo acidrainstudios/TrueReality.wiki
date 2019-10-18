@@ -2,7 +2,7 @@
 
 ## True Reality v0.2-Dev Dependencies List
 
-+ [GLEW 2.1.0](https://sourceforge.net/projects/glew/files/glew/2.1.0/)
++ [GLEW 2.1.0](https://github.com/Perlmint/glew-cmake/tree/glew-cmake-2.1.0)
 + [Boost 1.70.0](https://dl.bintray.com/boostorg/release/1.70.0/source/) 
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
@@ -28,7 +28,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 
 + 1) GLEW 2.1.0
      - Download GLEW 2.1.0 
-     - Run CMake with CmakeLists.txt in the build\cmake folder. 
+     - Run CMake with CmakeLists.txt folder. 
      - Press Configure 
      - Select Visual Studio 16 2019 Win64, press Finish
      - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release    
