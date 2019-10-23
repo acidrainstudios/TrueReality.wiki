@@ -111,8 +111,8 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
          - Add C:\workspace\windows to PATH environment variable (setx PATH "%PATH%;C:\workspace\windows)     
 
      - Launch msys2 shell from Visual Studio Code shell    
-         - Run VS2017 x64 Native Tools Command Prompt in ADMIN mode    
-         - Run C:\workspace\windows\msys64\msys2_shell.cmd -use-full-path :will open msys2 shell inheriting %PATH% from VS2017 prompt
+         - Run VS2019 x64 Native Tools Command Prompt in ADMIN mode    
+         - Run C:\workspace\windows\msys64\msys2_shell.cmd -use-full-path :will open msys2 shell inheriting %PATH% from VS2019 prompt
          - Check path in MSYS by running: printenv PATH
          - Ensure that the cl and link point to MSVC in MSYS window by typing in: which cl and which link   
          - cd /c/path/to/ffmpeg   (or where ever it is installed)    
