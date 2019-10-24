@@ -123,11 +123,10 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 
 
 + 7) LibJpeg 9c
-     - Copy Win32.Mak from C:\Program Files (x86)\Microsoft SDKs\Windows\v7.1A\Include to jpeg-9c folder
-     - Run VS2017 x64 Native Tools Command Prompt in Admin mode    
+     - Run VS2019 x64 Native Tools Command Prompt in Admin mode    
      - Navigate to the jpeg-9c folder
-     - nmake -f makefile.vc setup-v15
-     - Open the created jpeg.sln in VS2017, update the project
+     - nmake -f makefile.vs setup-v15
+     - Open the created jpeg.sln in VS2019, update the project
      - In the Configuration Manager, create a x64 profile, and set up an additional Debug build with file output that has a "d" "Target Name" $(ProjectName)d suffix. 
      - Remove NDEBUG from the Processor line in the debug profile 
      - Go to BUILD>Batch Build, select Debug and Release, and click Build
