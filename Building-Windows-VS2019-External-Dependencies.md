@@ -153,7 +153,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 + 9) LibPng 1.6.32
      - Run CMake   
      - Press Configure 
-     - Select Visual Studio 15 2017 Win64, press Finish
+     - Select Visual Studio 16 2019, press Finish
      - Fix the ZLib paths
      - Press Configure 
      - In CMAKE Add /MP on the end of CMAKE_C_FLAGS   
