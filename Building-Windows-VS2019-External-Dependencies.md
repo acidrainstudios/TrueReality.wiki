@@ -179,7 +179,7 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 + 11) FreeType 2.9
       - Run CMake   
       - Press Configure
-      - Select Visual Studio 15 2017 Win64, press Finish 
+      - Select Visual Studio 16 2019 Win64, press Finish 
       - In CMAKE change CMAKE_CONFIGURATION_TYPES to Debug;Release 
       - Change CMAKE_INSTALL_PREFIX to D:/Development/TrueReality/Ext (This is where my Ext folder is, you need to point your path to yours.)
       - Delete PNG_LIBRARY_DEBUG, PNG_LIBRARY_RELEASE, PNG_PNG_INCLUDE_DIR. OSG will not build with freetype png support. 
