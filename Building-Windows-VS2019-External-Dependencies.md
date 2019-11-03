@@ -168,10 +168,10 @@ First, Setup all the [TR Environmental Variables](https://github.com/acidrainstu
 
 + 10) GDAL 2.2.4
       - Download GDAL 2.2.4
-      - Run VS2017 x64 Native Tools Command Prompt in Admin mode
+      - Run VS2019 x64 Native Tools Command Prompt in Admin mode
       - Navigate to the GDAL folder
       - Open nmake.opt and edit GDAL_HOME to say: GDAL_HOME = "C:\MyMainData\Development\TrueReality\Ext"  (but with your Ext path)
-      - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2017
+      - Type in: generate_vcxproj.bat 15.0 64 gdal_vs2019
       - Type in: nmake -f makefile.vc MSVC_VER=1910 WIN64=1 devinstall
       - Delete the data and html folders that are created in Ext    
 
