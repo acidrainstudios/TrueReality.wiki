@@ -2,7 +2,7 @@
 
 ## True Reality v0.2-Dev Dependencies List
 
-+ [GLEW 2.1.0](https://github.com/Perlmint/glew-cmake/tree/glew-cmake-2.1.0)
++ [GLEW 2.2.0](https://sourceforge.net/projects/glew/files/glew/snapshots/glew-20190928.zip/download)
 + [Boost 1.70.0](https://dl.bintray.com/boostorg/release/1.70.0/source/) 
 + [Google Test 1.8.1](https://github.com/google/googletest/releases/tag/release-1.8.1) 
 + [JSonCPP 1.8.4](https://github.com/open-source-parsers/jsoncpp/tree/1.8.4) 
